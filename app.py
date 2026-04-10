@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-    return "Jenkins CI/CD Pipeline Working!"
+   return "CI/CD Pipeline Success!"
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
